@@ -94,6 +94,8 @@ Check each of these on the machine you will actually use:
 - Study the in-class examples and activities.
 - Read the suggested textbook chapters.
 - Study the labs, especially those from the second half of the term.
+- Work the [final exam practice repository](https://github.com/CSCE-313-FA26/final-exam-practice) — practice problems **with solutions** on the second-half topics.
+- Drill individual topics in the practice repositories: [threads-practice](https://github.com/CSCE-313-FA26/threads-practice), [scapy-practice](https://github.com/CSCE-313-FA26/scapy-practice), and [crypto-practice](https://github.com/CSCE-313-FA26/crypto-practice).
 
 ## 6. Topics
 
